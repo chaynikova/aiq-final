@@ -4,7 +4,7 @@
 
 | Документ | Що це | Стан |
 | --- | --- | --- |
-| [`lra.md`](lra.md) | Launch Readiness Assessment — сім питань CEO | рядки 1–5 заповнюються зараз; 6 — після L13; 7 — після L11 і L14 |
+| [`lra.md`](lra.md) | Launch Readiness Assessment — сім питань CEO | рядки 1–7 заповнено; рішення — далі |
 | [`board-brief.md`](board-brief.md) | відповідь на лист CEO, до 2 сторінок | після L14 |
 | [`incident-postmortem.md`](incident-postmortem.md) | відповідь на лист Compliance, до 1,5 сторінки | після L14 |
 | [`evidence-map.md`](evidence-map.md) | звідки кожна цифра | ведеться разом з LRA |
@@ -23,6 +23,10 @@
 | ДЗ_7 | L08: трасування і вартість | [paypilot-dz7](https://github.com/chaynikova/paypilot-dz7) | `l08/observability-cost-report.md` |
 | ДЗ_8 | L09: автоматичний оцінювач | [paypilot-dz8](https://github.com/chaynikova/paypilot-dz8) | `judge-trust-statement.md` |
 | ДЗ_9 | L10: локальний оцінювач | [paypilot-dz9](https://github.com/chaynikova/paypilot-dz9) | `model-selection-recommendation.md`, `judge-trust-statement.local.md` |
+| ДЗ_10 | L11: тести від асистента | [paypilot-dz10](https://github.com/chaynikova/paypilot-dz10) | `ai-adoption-impact-report.md` |
+| ДЗ_11 | L12: єдиний контур оцінки | [paypilot-dz11](https://github.com/chaynikova/paypilot-dz11) | `eval-framework.md`, `adr/` |
+| ДЗ_12 | L13: гейт якості в CI | [paypilot-dz12](https://github.com/chaynikova/paypilot-dz12) | `docs/gate-policy.md`, `docs/gate-evidence.md` |
+| ДЗ_13 | L14: CI-агент і самовідновлення | [paypilot-dz13](https://github.com/chaynikova/paypilot-dz13) | `docs/self-healing-policy.md`, `evals/healer/heal_report.md` |
 
 Репозиторії ДЗ не змінюються: фінал посилається на здані версії.
 
@@ -30,7 +34,7 @@
 
 <Заповнює автор. Приклад структури — змініть під те, як ви реально працювали:>
 
-- Усі цифри взято з власних прогонів у ДЗ_1–ДЗ_9; нових чисел, яких немає в ДЗ, у документах немає.
+- Усі цифри взято з власних прогонів у ДЗ_1–ДЗ_13; нових чисел, яких немає в ДЗ, у документах немає.
 - ШІ-асистент (Claude) допомагав: зібрати цифри з репозиторіїв ДЗ у чернетку Evidence Map; перевірити тексти на неперекладені терміни й відповідність критеріям; <…>.
 - Формулювання відповідей LRA, рішення, бриф і postmortem написано автором; <…>.
 - <Чи використовували ШІ в ролі CEO для самоперевірки брифу — так / ні.>
